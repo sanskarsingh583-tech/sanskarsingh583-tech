@@ -54,27 +54,46 @@ Hi, I'm **Sanskar**. I'm an aspiring software developer building a strong founda
 
 ## 🚀 Featured Work
 
-<div align="center">
+I focus on practical programming exercises and projects that help me strengthen my fundamentals.
 
-<a href="https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=Batch43_TeamRocket_SmartCampusParking&theme=tokyonight&hide_border=true" alt="Smart Campus Parking project card" />
-</a>
-
-<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=100-Days-of-Code&theme=tokyonight&hide_border=true" alt="100 Days of Code repository card" />
-</a>
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🚗 Smart Campus Parking System
-A C-based campus parking project featuring vehicle entry and exit, parking-slot management, fee calculation, and file handling.
 
-[View the project repository →](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
+A team-built C programming project for managing campus parking.
+
+- Vehicle entry, exit and slot tracking
+- Car/bike billing and duration calculation
+- File-based parking history
+- Structures, arrays, functions and file handling
+
+**Tech:** C · File I/O · Structures
+
+[Open project repository](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
+
+</td>
+<td width="50%" valign="top">
 
 ### 💯 100 Days of Code
-A day-organised collection of C programming exercises documenting a completed coding-practice challenge.
 
-[Explore the coding journey →](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+A day-organised collection of C programming practice from a completed coding challenge.
+
+- Daily practice folders currently available through Day 96
+- Exercises covering C fundamentals
+- Problem-solving and programming practice
+- A record of continued learning
+
+**Tech:** C · Problem Solving · Git
+
+[Explore the challenge repository](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+
+</td>
+</tr>
+</table>
+
+> Some project repositories are currently private, so visitors may need access to view their source code. I’ll add screenshots and public demos when they are available and appropriate to share.
 
 ## 📈 GitHub Dashboard
 
