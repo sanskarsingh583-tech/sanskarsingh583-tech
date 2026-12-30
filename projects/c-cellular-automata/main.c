@@ -47,15 +47,15 @@ static void evolve(int grid[ROWS][COLS]) {
 
 static void display(const int grid[ROWS][COLS], unsigned generation) {
     unsigned alive = 0;
-    printf("\\nGeneration %u\\n", generation);
+    printf("\nGeneration %u\n", generation);
     for (int r = 0; r < ROWS; r++) {
         for (int c = 0; c < COLS; c++) {
             putchar(grid[r][c] ? '#' : '.');
             alive += (unsigned)grid[r][c];
         }
-        putchar('\\n');
+        putchar('\n');
     }
-    printf("Living cells: %u / %d\\n", alive, ROWS * COLS);
+    printf("Living cells: %u / %d\n", alive, ROWS * COLS);
 }
 
 static void seed_blinker(int grid[ROWS][COLS]) {
@@ -75,7 +75,7 @@ int main(void) {
     puts("Conway-style life simulation on a finite grid.");
     for (;;) {
         display(grid, generation);
-        puts("\\n1. Advance one generation");
+        puts("\n1. Advance one generation");
         puts("2. Run ten generations");
         puts("3. Reset to glider pattern");
         puts("4. Load blinker pattern");
@@ -83,7 +83,7 @@ int main(void) {
         printf("Choose: ");
         if (!fgets(line, sizeof line, stdin)) break;
         choice = strtol(line, &end, 10);
-        if (end == line || (*end != '\\n' && *end != '\\0')) {
+        if (end == line || (*end != '\n' && *end != '\0')) {
             puts("Enter a menu number.");
             continue;
         }
