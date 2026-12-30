@@ -107,6 +107,12 @@ A day-organised collection of C programming practice from a completed coding cha
 
 ## 🧪 Original C Project Lab
 
+<div align="center">
+
+<a href="./PROJECTS_SHOWCASE.md"><img src="https://img.shields.io/badge/OPEN_THE_ANIMATED_PROJECT_SHOWCASE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Open the project showcase" /></a>
+
+</div>
+
 Three focused C projects exploring different problem-solving approaches—not just the usual menu-driven record managers.
 
 | Project | What it demonstrates | Explore |
