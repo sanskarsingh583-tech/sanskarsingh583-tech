@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:4C1D95,70:7E22CE,100:EC4899&height=190&section=header&text=PROJECT%20SHOWCASE&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Small%20systems%20%7C%20Clear%20logic%20%7C%20C%20programming&descSize=15&descAlignY=62" width="100%" alt="Animated purple project showcase banner" />
 
 <a href="./README.md"><img src="https://img.shields.io/badge/←_PROFILE-7C3AED?style=for-the-badge&logo=github" alt="Back to profile" /></a>
-<a href="./projects/"><img src="https://img.shields.io/badge/C_PROJECT_LAB-C026D3?style=for-the-badge&logo= C" alt="C project lab" /></a>
+<a href="./projects/"><img src="https://img.shields.io/badge/C_PROJECT_LAB-C026D3?style=for-the-badge&logo=c" alt="C project lab" /></a>
 <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-6D28D9?style=for-the-badge&logo=github" alt="All repositories" /></a>
 
 </div>
