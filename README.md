@@ -109,24 +109,38 @@ Three focused C projects exploring different problem-solving approaches—not ju
 
 Each project has its own source code and README. The first versions were prepared with AI assistance; I’m treating them as learning starters to compile, understand, test and personalise before claiming completed project work.
 
-## 📈 GitHub Dashboard
+## 📊 Contribution Zone
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&theme=radical&hide_border=true" alt="GitHub contribution streak statistics" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:7E22CE,100:DB2777&height=3&section=header" width="100%" alt="" />
 
+<p><b>CODE • LEARN • BUILD • REPEAT</b></p>
+<sub>A live snapshot of my GitHub activity and the languages used across my repositories.</sub>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&theme=radical&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<br/><br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&theme=radical&hide_border=true" alt="Most used languages" />
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100_DAYS_OF_CODE-LEARNING_JOURNEY-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="100 Days of Code learning journey" /></a>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&theme=synthwave&hide_border=true&background=0D1117&ring=C084FC&fire=F472B6&currStreakLabel=E9D5FF" width="90%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=F472B6&text_color=E9D5FF&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF" alt="Most used programming languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0D1117&color=E9D5FF&line=C084FC&point=F472B6&area_color=7E22CE&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution activity timeline" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&theme=react&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake following the actual GitHub contribution calendar" />
 
-<img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated visualization of the GitHub contribution calendar" />
-
-<sub>The animation is generated from the public GitHub contribution calendar. It reflects recorded activity and does not create contributions.</sub>
+<sub>Live widgets may take a little time to refresh. The contribution animation visualises recorded GitHub activity; it does not generate contributions.</sub>
 
 </div>
 
