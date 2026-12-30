@@ -131,13 +131,13 @@ Each project has its own source code and README. The first versions were prepare
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:7E22CE,100:DB2777&height=3&section=header" width="100%" alt="" />
 
-<p><b>CODE • LEARN • BUILD • REPEAT</b></p>
-<sub>A live snapshot of my GitHub activity and the languages used across my repositories.</sub>
+<p><b>REAL WORK • TRACEABLE COMMITS • CONTINUOUS LEARNING</b></p>
+<sub>This section combines live GitHub activity widgets with examples that link directly to commits in my repositories.</sub>
 
 <br/><br/>
 
-<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100_DAYS_OF_CODE-LEARNING_JOURNEY-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="100 Days of Code learning journey" /></a>
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
+<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code/commits/main/"><img src="https://img.shields.io/badge/VERIFY_COMMIT_HISTORY-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Verify commit history" /></a>
 
 <br/><br/>
 
@@ -150,19 +150,38 @@ Each project has its own source code and README. The first versions were prepare
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0D1117&color=E9D5FF&line=C084FC&point=F472B6&area_color=7E22CE&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution activity timeline" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution calendar snake in a theme-matched color palette" />
-</picture>
-
-<sub>Live widgets may take a little time to refresh. The contribution animation visualises recorded GitHub activity; it does not generate contributions.</sub>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0D1117&color=E9D5FF&line=C084FC&point=F472B6&area_color=7E22CE&area=true&hide_border=true&custom_title=GITHUB%20ACTIVITY%20TIMELINE" width="100%" alt="GitHub contribution activity timeline" />
 
 </div>
+
+### 🔎 Verified contribution examples
+
+The links below open original GitHub commits. They show concrete changes rather than manually generated activity numbers.
+
+| Contribution | What changed | Evidence |
+|:--|:--|:--|
+| C fundamentals | Added an early C exercise that reads two numbers and prints their sum. | [View Day 1 commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/ae4b8272889c5abd2760cc834b82a3769e91b664) |
+| File handling | Added a C solution that reads integers from a file and calculates their sum and average. | [View Day 79 commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/3a1e9f65984a757e2e2c6c230f4ead4c1e0deb73) |
+| Enums and structures | Added solutions for Days 79–96, including file operations, enumerations, student records and nested structures. | [View 18-file commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/ff4136a6f1005495f611879c00496fde9e7db12f) |
+| Documentation | Improved the challenge README with a banner, navigation links and clearer project presentation. | [View README commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/61ded252cfb0ed690ab71daa8504b28fecab9052) |
+
+### 🧭 Learning progression
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-FOUNDATIONS-6D28D9?style=for-the-badge" alt="Foundations" />
+<img src="https://img.shields.io/badge/02-PROBLEM_SOLVING-7C3AED?style=for-the-badge" alt="Problem solving" />
+<img src="https://img.shields.io/badge/03-FILE_HANDLING-A21CAF?style=for-the-badge" alt="File handling" />
+<img src="https://img.shields.io/badge/04-STRUCTURED_DATA-DB2777?style=for-the-badge" alt="Structured data" />
+
+</div>
+
+- **Foundations:** input, output, variables and arithmetic.
+- **Problem solving:** conditions, loops, arrays and strings.
+- **File handling:** reading and writing data with C file functions.
+- **Structured data:** enumerations, structures and nested records.
+
+<sub>Accuracy note: these are selected, directly verifiable examples—not a claim that every day corresponds to a separate commit. The repository currently documents practice folders through Day 96. Live widgets depend on their external services and GitHub's public activity data; they may refresh with a delay.</sub>
 
 ## 🎯 What I'm Working Towards
 
