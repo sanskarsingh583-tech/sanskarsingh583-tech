@@ -1,29 +1,40 @@
 # C Programming Projects
 
-A collection of small, separate C projects. Each folder is self-contained and has its own source file and project guide.
+A collection of focused C projects. Each project has its own directory, implementation, build guide, and learning notes.
 
-## Project catalogue
+## Featured project lab
 
-| Project | Main C concepts | Folder |
+| Project | What makes it interesting | Main C concepts |
 |---|---|---|
-| **C Expense Tracker** | Structures, functions, input validation, file handling, parsing and totals | [c-expense-tracker](./c-expense-tracker/) |
-| **C Fundamentals Quiz Game** | Arrays of structures, loops, conditions, character input and scoring | [c-quiz-game](./c-quiz-game/) |
-| **Mini Library Manager** | Structures, arrays, functions, searching and menu-driven logic | [c-library-manager](./c-library-manager/) |
+| **Campus Help-Desk Queue Simulator** | A stable priority queue that models support requests and tracks service metrics | Linked lists, pointers, dynamic memory, structures, file append |
+| **Text Signal Analyzer** | Streams through a text file and extracts structural and word-frequency signals | File I/O, strings, character handling, arrays, sorting |
+| **Cellular Automata Lab** | Evolves a 2D grid according to neighbour-based rules and compares patterns | 2D arrays, nested loops, boundary checks, state transitions |
 
-## Build any project
+## Open a project
 
-Open the selected project folder in a terminal and follow its README. Each project can be compiled independently with GCC or Clang.
+- [Campus Help-Desk Queue Simulator](./c-campus-queue/)
+- [Text Signal Analyzer](./c-text-signal-analyzer/)
+- [Cellular Automata Lab](./c-cellular-automata/)
 
-Typical command:
+Each folder contains a `main.c` file and a README with build instructions, concepts, test ideas, and current limitations.
+
+## Build
+
+Open one project folder in a terminal and compile its `main.c` independently:
 
 ```bash
 gcc -std=c11 -Wall -Wextra -Wpedantic main.c -o app
+./app
 ```
 
-Run the generated executable from that same folder (for example, `./app` on macOS/Linux).
+For Text Signal Analyzer, pass a text-file path:
+
+```bash
+./app sample.txt
+```
 
 ## Learning roadmap
 
-These projects are learning starters. A useful next step is to add your own feature, test edge cases, and document what you changed. Suggested topics include pointers, dynamic memory, header/source separation, file formats, and automated tests.
+The next improvements include automated tests, more robust input handling, modular header/source files, and additional experiments.
 
-> The initial versions were prepared with AI assistance. Review and personalise each project before presenting it as your own completed work.
+> These initial implementations were prepared with AI assistance. Compile, test, understand, and personalise them before presenting them as completed personal work.
