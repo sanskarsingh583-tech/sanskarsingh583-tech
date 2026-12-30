@@ -12,6 +12,12 @@
 <img src="https://komarev.com/ghpvc/?username=sanskarsingh583-tech&style=for-the-badge&color=C026D3&label=PROFILE+VIEWS" alt="Profile views" />
 <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-6D28D9?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
 
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-7C3AED?style=flat-square&logo=github" alt="Projects" /></a>
+<a href="#-about-me"><img src="https://img.shields.io/badge/ABOUT_ME-9333EA?style=flat-square" alt="About me" /></a>
+<a href="#-featured-work"><img src="https://img.shields.io/badge/FEATURED_WORK-C026D3?style=flat-square" alt="Featured work" /></a>
+<a href="#-contribution-zone"><img src="https://img.shields.io/badge/ACTIVITY-DB2777?style=flat-square" alt="Activity" /></a>
+<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100_DAYS_OF_CODE-6D28D9?style=flat-square" alt="100 Days of Code" /></a>
+
 </div>
 
 ---
@@ -49,6 +55,10 @@ Hi, I'm **Sanskar**. I'm an aspiring software developer building a strong founda
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and Visual Studio Code" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=700&color=C084FC&center=true&vCenter=true&width=520&lines=Learning+C+programming;Practising+Git+and+GitHub;Exploring+problem+solving" alt="Animated learning focus" />
 
 </div>
 
@@ -138,7 +148,11 @@ Each project has its own source code and README. The first versions were prepare
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake following the actual GitHub contribution calendar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution calendar snake in a theme-matched color palette" />
+</picture>
 
 <sub>Live widgets may take a little time to refresh. The contribution animation visualises recorded GitHub activity; it does not generate contributions.</sub>
 
@@ -151,6 +165,18 @@ Each project has its own source code and README. The first versions were prepare
 - Writing readable, well-organised code.
 - Becoming more confident with Git and GitHub.
 - Exploring new technologies as I learn.
+
+<details>
+<summary><b>🧭 Explore my profile</b></summary>
+
+- [Featured team project: Smart Campus Parking](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
+- [100 Days of Code practice](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+- [Campus Help-Desk Queue Simulator](./projects/c-campus-queue/)
+- [Text Signal Analyzer](./projects/c-text-signal-analyzer/)
+- [Cellular Automata Lab](./projects/c-cellular-automata/)
+- [All repositories](https://github.com/sanskarsingh583-tech?tab=repositories)
+
+</details>
 
 <details>
 <summary><b>💡 A note about my learning journey</b></summary>
