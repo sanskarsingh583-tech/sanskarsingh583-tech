@@ -80,6 +80,9 @@ A day-organised collection of C programming exercises documenting a completed co
 
 <div align="center">
 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics" />
+
+
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
