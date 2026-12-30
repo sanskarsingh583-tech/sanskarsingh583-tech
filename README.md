@@ -95,6 +95,18 @@ A day-organised collection of C programming practice from a completed coding cha
 
 > Some project repositories are currently private, so visitors may need access to view their source code. I’ll add screenshots and public demos when they are available and appropriate to share.
 
+## 🧪 C Project Lab
+
+Three small, beginner-friendly C projects are available in this profile repository. They are starter projects to study, compile, test, and improve.
+
+| Project | What it demonstrates | Source |
+|:--|:--|:--|
+| 💸 Expense Tracker | Structures, input validation, file handling and totals | [Open source](./projects/c-expense-tracker/) |
+| 🧠 C Fundamentals Quiz | Arrays of structures, loops, conditions and scoring | [Open source](./projects/c-quiz-game/) |
+| 📚 Mini Library Manager | Structures, arrays, searching and menu-driven logic | [Open source](./projects/c-library-manager/) |
+
+Each project includes build instructions and ideas for further development. These are starter examples—not claims of completed personal projects. Try them, understand the code, and add your own improvements.
+
 ## 📈 GitHub Dashboard
 
 <div align="center">
