@@ -95,19 +95,19 @@ A day-organised collection of C programming practice from a completed coding cha
 
 > Some project repositories are currently private, so visitors may need access to view their source code. I’ll add screenshots and public demos when they are available and appropriate to share.
 
-## 🧪 C Programming Projects
+## 🧪 Original C Project Lab
 
-A set of **separate C projects**, each focused on different programming concepts. Every project has its own folder, source code, README, build instructions, and individual commit history.
+Three focused C projects exploring different problem-solving approaches—not just the usual menu-driven record managers.
 
-| Project | C concepts demonstrated | Project |
+| Project | What it demonstrates | Explore |
 |:--|:--|:--|
-| 💸 **C Expense Tracker** | Structures, functions, input validation, file handling and data parsing | [Explore](./projects/c-expense-tracker/) |
-| 🧠 **C Fundamentals Quiz Game** | Arrays of structures, loops, conditions, character input and scoring | [Explore](./projects/c-quiz-game/) |
-| 📚 **Mini Library Manager** | Structures, arrays, searching, state changes and menu-driven logic | [Explore](./projects/c-library-manager/) |
+| 🧭 **Campus Help-Desk Queue Simulator** | Priority scheduling, linked lists, pointers and service metrics | [Open project](./projects/c-campus-queue/) |
+| 🔎 **Text Signal Analyzer** | Streaming file analysis, string processing and term frequency | [Open project](./projects/c-text-signal-analyzer/) |
+| 🧬 **Cellular Automata Lab** | 2D arrays, neighbour counting and grid-state simulation | [Open project](./projects/c-cellular-automata/) |
 
-**[View the complete C Projects catalogue →](./projects/)**
+**[Browse the C project catalogue →](./projects/)**
 
-These are AI-assisted learning starters. Compile, test, understand, and personalise them before presenting them as completed personal work.
+Each project has its own source code and README. The first versions were prepared with AI assistance; I’m treating them as learning starters to compile, understand, test and personalise before claiming completed project work.
 
 ## 📈 GitHub Dashboard
 
