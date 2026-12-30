@@ -162,6 +162,7 @@ The links below open original GitHub commits. They show concrete changes rather 
 |:--|:--|:--|
 | C fundamentals | Added an early C exercise that reads two numbers and prints their sum. | [View Day 1 commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/ae4b8272889c5abd2760cc834b82a3769e91b664) |
 | File handling | Added a C solution that reads integers from a file and calculates their sum and average. | [View Day 79 commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/3a1e9f65984a757e2e2c6c230f4ead4c1e0deb73) |
+| Defensive C programming | Improved the Day 79 solution with strict integer parsing, malformed-input checks, sum-overflow protection and file-close error handling. | [View code improvement](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/f328dac6c9cc890b9537d0dd246a5afbcd5c16fc) |
 | Enums and structures | Added solutions for Days 79–96, including file operations, enumerations, student records and nested structures. | [View 18-file commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/ff4136a6f1005495f611879c00496fde9e7db12f) |
 | Documentation | Improved the challenge README with a banner, navigation links and clearer project presentation. | [View README commit](https://github.com/sanskarsingh583-tech/100-Days-of-Code/commit/61ded252cfb0ed690ab71daa8504b28fecab9052) |
 
