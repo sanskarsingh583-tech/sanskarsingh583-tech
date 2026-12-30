@@ -57,7 +57,7 @@ static int enqueue(Ticket **head) {
         cursor = &(*cursor)->next;
     item->next = *cursor;
     *cursor = item;
-    printf("Ticket #%u added to the queue.\\n", item->id);
+    printf("Ticket #%u added to the queue.\n", item->id);
     return 1;
 }
 
@@ -67,12 +67,12 @@ static void show_queue(const Ticket *head) {
         puts("The queue is empty.");
         return;
     }
-    puts("\\nPOSITION  ID     PRIORITY  REQUESTER                 TOPIC");
+    puts("\nPOSITION  ID     PRIORITY  REQUESTER                 TOPIC");
     puts("--------------------------------------------------------------------------");
     while (head) {
         const char *label = head->priority == 1 ? "Priority" :
                             head->priority == 2 ? "Standard" : "Flexible";
-        printf("%-9u %-6u %-9s %-25s %s\\n", position++, head->id,
+        printf("%-9u %-6u %-9s %-25s %s\n", position++, head->id,
                label, head->requester, head->topic);
         head = head->next;
     }
@@ -89,13 +89,13 @@ static void serve_next(Ticket **head) {
     *head = item->next;
     log = fopen(LOG_FILE, "a");
     if (log) {
-        fprintf(log, "%u|%s|%s|%d\\n", item->id, item->requester,
+        fprintf(log, "%u|%s|%s|%d\n", item->id, item->requester,
                 item->topic, item->priority);
         fclose(log);
     } else {
         perror("Could not write service log");
     }
-    printf("Now serving ticket #%u for %s (%s).\\n",
+    printf("Now serving ticket #%u for %s (%s).\n",
            item->id, item->requester, item->topic);
     served_count++;
     free(item);
@@ -110,9 +110,9 @@ static void show_metrics(const Ticket *head) {
         else flexible++;
         head = head->next;
     }
-    puts("\\n--- Queue snapshot ---");
-    printf("Waiting: %u | Served this session: %u\\n", waiting, served_count);
-    printf("Priority: %u | Standard: %u | Flexible: %u\\n",
+    puts("\n--- Queue snapshot ---");
+    printf("Waiting: %u | Served this session: %u\n", waiting, served_count);
+    printf("Priority: %u | Standard: %u | Flexible: %u\n",
            priority, standard, flexible);
 }
 
@@ -130,14 +130,14 @@ int main(void) {
     long choice;
     puts("=== CAMPUS HELP-DESK QUEUE SIMULATOR ===");
     for (;;) {
-        puts("\\n1. Create support ticket");
+        puts("\n1. Create support ticket");
         puts("2. View waiting queue");
         puts("3. Serve next ticket");
         puts("4. Queue metrics");
         puts("0. Exit");
         if (!read_line("Choose: ", line, sizeof line)) break;
         choice = strtol(line, &end, 10);
-        if (end == line || *end != '\\0') {
+        if (end == line || *end != '\0') {
             puts("Enter a menu number.");
             continue;
         }
