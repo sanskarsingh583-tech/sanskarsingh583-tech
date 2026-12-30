@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=200&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Developer%20%7C%20C%20Programmer&descSize=16&descAlignY=58" width="100%" alt="Sanskar Singh developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=200&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Software%20Developer%20%7C%20C%20Programmer&descSize=16&descAlignY=58" width="100%" alt="Sanskar Singh developer banner" />
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=100+Days+of+Code+%E2%9C%93+Completed;Learning+by+building;Curious+mind.+Consistent+practice." alt="Animated developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=100+Days+of+Code+%E2%9C%93+Completed;C+programmer+in+progress;Building+projects.+Learning+every+day.;Curious+mind.+Consistent+practice." alt="Animated developer introduction" />
 </a>
 
 <br/>
@@ -45,6 +45,14 @@ Hey! I'm **Sanskar** — an aspiring software developer learning to turn ideas i
 [See my 100-day coding journey →](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
 
 ## ⚙️ Tech Stack
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2200&pause=700&color=22D3EE&center=true&vCenter=true&width=520&lines=%3E+git+status;%3E+learning+new+things;%3E+building+the+next+project" alt="Animated terminal-style status line" />
+
+</div>
+
+
 
 <div align="center">
 
