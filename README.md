@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Sanskar%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%7C%20C%20Programmer&descSize=16&descAlignY=58" width="100%" alt="Sanskar Singh profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=200&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Developer%20%7C%20C%20Programmer&descSize=16&descAlignY=58" width="100%" alt="Sanskar Singh developer banner" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+by+building;Practising+problem-solving+with+C;Turning+curiosity+into+code" alt="Animated introduction" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=100+Days+of+Code+%E2%9C%93+Completed;Learning+by+building;Curious+mind.+Consistent+practice." alt="Animated developer introduction" />
 </a>
 
 <br/>
@@ -19,45 +19,63 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Sanskar**, an aspiring developer who enjoys understanding how things work and building practical projects.
+Hey! I'm **Sanskar** — an aspiring software developer learning to turn ideas into working programs.
 
-- 🌱 Currently strengthening my **C programming** fundamentals.
-- 🧠 Practising logic, problem-solving, and writing readable code.
-- 🛠️ Learning through hands-on projects and consistent coding practice.
-- 🤝 Interested in collaborating, sharing ideas, and learning from other developers.
+- 💻 Building my programming foundation with **C**.
+- 🏆 Completed a **100 Days of Code** practice journey.
+- 🧠 Interested in problem-solving, logic, and writing clean code.
+- 🚀 Learning by building projects and improving one step at a time.
+- 🤝 Open to learning with other developers and beginner-friendly collaboration.
 
-## ⚙️ Tools I Use
+## 🏆 Milestones
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and VS Code icons" />
+| Achievement | Status |
+|:--|:--:|
+| 100 Days of Code in C | ✅ Completed |
+| Built a Smart Campus Parking project | ✅ Built |
+| Practising Git and GitHub | 🌱 Ongoing |
+| Exploring new programming concepts | 🌱 Ongoing |
 
 </div>
 
-## 🚀 Featured Work
+**100 Days of Code:** I completed a structured coding-practice journey with C exercises organised by day. The repository documents that learning work.
+
+[See my 100-day coding journey →](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+
+## ⚙️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and VS Code" />
+
+</div>
+
+## 🚀 Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=Batch43_TeamRocket_SmartCampusParking&theme=tokyonight&hide_border=true" alt="Smart Campus Parking System repository card" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=Batch43_TeamRocket_SmartCampusParking&theme=tokyonight&hide_border=true" alt="Smart Campus Parking project card" />
 </a>
 <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=100-Days-of-Code&theme=tokyonight&hide_border=true" alt="100 Days of Code repository card" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sanskarsingh583-tech&repo=100-Days-of-Code&theme=tokyonight&hide_border=true" alt="100 Days of Code project card" />
 </a>
 
 </div>
 
 ### 🚗 Smart Campus Parking System
-A C-based campus parking simulation featuring vehicle entry and exit, slot management, fee calculation, and file handling.
+A C-based campus parking simulation with vehicle entry and exit, slot management, fee calculation, and file handling.
 
 [Explore the project →](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
 
-### 💯 100 Days of Code
-A structured coding-practice journey focused on consistency and improving C programming through daily exercises.
+### 💯 100 Days of Code — Completed
+A collection of C programming practice solutions organised into day folders, documenting a completed 100-day learning challenge.
 
-[Explore the journey →](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+[Explore the repository →](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
 
-## 📊 GitHub Dashboard
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -66,25 +84,21 @@ A structured coding-practice journey focused on consistency and improving C prog
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sanskarsingh583-tech&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
-
-<br/>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
-## 🎯 What I'm Working Towards
+## 🔭 What's Next
 
-- [ ] Become more confident with C and core programming concepts.
-- [ ] Build projects that solve clear, practical problems.
-- [ ] Improve documentation and code quality.
-- [ ] Explore new tools as my skills grow.
+- Strengthen C programming and core computer science fundamentals.
+- Build more practical projects.
+- Improve code quality, testing, and documentation.
+- Explore additional programming languages and tools.
 
 <details>
-<summary><b>✨ My approach to learning</b></summary>
+<summary><b>✨ My learning philosophy</b></summary>
 
-I believe progress comes from curiosity, practice, and learning from mistakes. I use this profile to document what I build and what I learn along the way.
+Consistency matters. Completing 100 days of coding taught me the value of regular practice, patience, and learning from problems. I'm continuing that journey through projects and new challenges.
 
 </details>
 
@@ -92,11 +106,11 @@ I believe progress comes from curiosity, practice, and learning from mistakes. I
 
 <div align="center">
 
-**Thanks for visiting!**
+**Thanks for visiting my profile!**
 
-*Keep learning · Keep building · Keep improving*
+*Build with curiosity. Learn with consistency.*
 
-<a href="https://github.com/sanskarsingh583-tech">Explore my repositories</a>
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories">Explore all my repositories →</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" alt="" />
 
