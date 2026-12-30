@@ -91,6 +91,10 @@ A day-organised collection of C programming exercises documenting a completed co
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 
+<img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated visualization of the GitHub contribution calendar" />
+
+<sub>The animation is generated from the public GitHub contribution calendar. It reflects recorded activity and does not create contributions.</sub>
+
 </div>
 
 ## 🎯 What I'm Working Towards
