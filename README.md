@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:1E40AF,75:0891B2,100:22D3EE&height=220&section=header&text=Sanskar%20Singh&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=62" width="100%" alt="Animated blue developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:3B0764,70:7E22CE,100:EC4899&height=220&section=header&text=Sanskar%20Singh&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Aspiring%20Software%20Developer&descSize=18&descAlignY=62" width="100%" alt="Animated purple neon developer banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=700&lines=100+Days+of+Code+%E2%9C%93+Completed;Learning+C+and+problem+solving;Building+projects+one+step+at+a+time;Always+learning.+Always+improving." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=D8B4FE&center=true&vCenter=true&width=700&lines=100+Days+of+Code+%E2%9C%93+Completed;Learning+C+and+problem+solving;Building+projects+one+step+at+a+time;Always+learning.+Always+improving." alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/sanskarsingh583-tech?tab=followers"><img src="https://img.shields.io/github/followers/sanskarsingh583-tech?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=sanskarsingh583-tech&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
-<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0F766E?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+<a href="https://github.com/sanskarsingh583-tech?tab=followers"><img src="https://img.shields.io/github/followers/sanskarsingh583-tech?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=sanskarsingh583-tech&style=for-the-badge&color=C026D3&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-6D28D9?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
 
 </div>
 
@@ -99,16 +99,16 @@ A day-organised collection of C programming practice from a completed coding cha
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&theme=radical&hide_border=true" alt="GitHub contribution streak statistics" />
 
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&theme=radical&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&theme=radical&hide_border=true" alt="Most used languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&theme=react&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 
 <img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" alt="Animated visualization of the GitHub contribution calendar" />
 
@@ -141,6 +141,6 @@ Completing 100 days of coding helped me value consistency, patience, and learnin
 
 <a href="https://github.com/sanskarsingh583-tech?tab=repositories">Browse my repositories</a> · <a href="https://github.com/sanskarsingh583-tech">Back to profile</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,45:1D4ED8,100:0B1020&height=115&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,45:7E22CE,100:090014&height=115&section=footer" width="100%" alt="" />
 
 </div>
