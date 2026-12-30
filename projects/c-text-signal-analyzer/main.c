@@ -46,7 +46,7 @@ int main(int argc, char **argv) {
     char token[WORD_LEN];
 
     if (argc != 2) {
-        fprintf(stderr, "Usage: %s <text-file>\\n", argv[0]);
+        fprintf(stderr, "Usage: %s <text-file>\n", argv[0]);
         return 2;
     }
     file = fopen(argv[1], "rb");
@@ -57,7 +57,7 @@ int main(int argc, char **argv) {
 
     while ((ch = fgetc(file)) != EOF) {
         bytes++;
-        if (ch == '\\n') {
+        if (ch == '\n') {
             lines++;
             if (!line_has_content) blank_lines++;
             if (line_length > longest) longest = line_length;
@@ -74,14 +74,14 @@ int main(int argc, char **argv) {
             if (token_length < WORD_LEN - 1)
                 token[token_length++] = (char)tolower((unsigned char)ch);
         } else if (token_length > 0) {
-            token[token_length] = '\\0';
+            token[token_length] = '\0';
             record_word(token);
             words++;
             token_length = 0;
         }
     }
     if (token_length > 0) {
-        token[token_length] = '\\0';
+        token[token_length] = '\0';
         record_word(token);
         words++;
     }
@@ -93,17 +93,17 @@ int main(int argc, char **argv) {
     fclose(file);
 
     qsort(terms, term_count, sizeof terms[0], compare_terms);
-    puts("\\n========== TEXT SIGNAL REPORT ==========");
-    printf("File: %s\\n", argv[1]);
-    printf("Bytes: %zu\\nLines: %zu\\nWords: %zu\\nBlank lines: %zu\\n",
+    puts("\n========== TEXT SIGNAL REPORT ==========");
+    printf("File: %s\n", argv[1]);
+    printf("Bytes: %zu\nLines: %zu\nWords: %zu\nBlank lines: %zu\n",
            bytes, lines, words, blank_lines);
-    printf("Longest line: %zu characters\\n", longest);
-    puts("\\nMost frequent retained terms:");
+    printf("Longest line: %zu characters\n", longest);
+    puts("\nMost frequent retained terms:");
     if (term_count == 0) puts("  (no words found)");
     for (size_t i = 0; i < term_count && i < TOP_TERMS; i++)
-        printf("  %-20s %u\\n", terms[i].word, terms[i].count);
+        printf("  %-20s %u\n", terms[i].word, terms[i].count);
     if (term_count == MAX_TERMS)
-        puts("\\nNote: frequency table stores at most 32 distinct terms.");
+        puts("\nNote: frequency table stores at most 32 distinct terms.");
     puts("=========================================");
     return 0;
 }
