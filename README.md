@@ -1,7 +1,7 @@
 <!-- Profile README | Inspired by the reference layout; original profile content -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071923,35:0B3B45,70:0F766E,100:164E63&height=210&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20PROBLEM%20SOLVING&descSize=16&descColor=A5F3FC&descAlignY=60&animation=twinkling" width="100%" alt="Animated teal and cyan header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071923,35:0B3B45,70:0F766E,100:164E63&height=210&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20PROBLEM%20SOLVING&descSize=16&descColor=A5F3FC&descAlignY=60&animation=fade" width="100%" alt="Animated teal and cyan header" />
 </p>
 
 <h2 align="center">Hi there, I'm Sanskar Singh 👋</h2>
@@ -142,5 +142,5 @@ I'm building my programming foundation through C, logical problem-solving, and h
 <p align="center"><i>Learning through code · Building with logic · Improving with practice</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:0F766E,100:071923&height=110&section=footer&animation=twinkling" width="100%" alt="Animated teal and cyan footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:0F766E,100:071923&height=110&section=footer&animation=fade" width="100%" alt="Animated teal and cyan footer" />
 </p>
