@@ -96,6 +96,16 @@ My completed 100 Days of Code challenge, focused on building consistency and imp
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0B1220&color=CBD5E1&line=14B8A6&point=67E8F9&area=true&area_color=0B3B45&hide_border=true" width="96%" alt="GitHub activity graph" />
 </p>
 
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
 ## Say hello
 
 <p align="center">
