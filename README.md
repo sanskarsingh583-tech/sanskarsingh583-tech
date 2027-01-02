@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0F766E&height=190&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=Aspiring%20Software%20Developer&descSize=18&descColor=CFFAFE&descAlignY=68" width="100%" alt="Navy and teal profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:164E63,100:0F766E&height=210&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20Programming%20%7C%20Building%20with%20Logic&descSize=17&descColor=CFFAFE&descAlignY=62&animation=fadeIn" width="100%" alt="Navy and teal profile banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=C+Programming;Learning+by+Building;Problem+Solving+%7C+Continuous+Learning" alt="Short developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+in+C;Linked+Lists+%7C+Priority+Queues;Streaming+Text+Analysis;Cellular+Automata+%7C+Grid+Simulation;Smart+Campus+Parking+System;Learning+by+Building+%26+Testing" alt="Short developer introduction" />
 
 <br/>
 
