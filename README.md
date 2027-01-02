@@ -1,16 +1,16 @@
 <!-- Professional profile README | sanskarsingh583-tech -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:12304A,100:0F766E&height=210&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20PROBLEM%20SOLVING&descSize=15&descColor=BAE6FD&descAlignY=61&animation=fadeIn" width="100%" alt="Navy and teal profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071923,35:0B3B45,70:0F766E,100:164E63&height=220&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20BUILDING%20WITH%20LOGIC&descSize=15&descColor=A5F3FC&descAlignY=61&animation=twinkling" width="100%" alt="Animated teal and cyan technology profile banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+projects+with+C;Smart+Campus+Parking+System;Practising+linked+lists+%26+priority+queues;Exploring+text+analysis+%26+grid+simulation;Learning+by+building+and+testing" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=5EEAD4&center=true&vCenter=true&width=800&lines=Building+projects+with+C;Smart+Campus+Parking+System;Practising+linked+lists+%26+priority+queues;Exploring+text+analysis+%26+grid+simulation;Learning+by+building+and+testing" alt="Animated introduction" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-155E75?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-0F766E?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code completed" /></a>
+  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-0891B2?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code completed" /></a>
 </p>
 
 ## Learning log
@@ -43,10 +43,10 @@ I learn by writing programs, testing ideas, and applying programming concepts in
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C-0E7490?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Version%20Control-Git-334155?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Platform-GitHub-1E40AF?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Editor-VS%20Code-0369A1?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/Language-C-0F766E?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Version%20Control-Git-0E7490?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Platform-GitHub-155E75?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-0891B2?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
 ## Projects I've worked on
@@ -82,18 +82,18 @@ My completed 100 Days of Code challenge, focused on building consistency and imp
 ## Progress so far
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=2DD4BF&text_color=CBD5E1&ring_color=0F766E" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=2DD4BF&text_color=CBD5E1&ring_color=14B8A6" height="165" alt="GitHub statistics" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" height="165" alt="Most used languages" />
 </p>
 
 ## Learning streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&hide_border=true&background=0B1220&ring=0F766E&fire=2DD4BF&currStreakLabel=67E8F9&sideLabels=BAE6FD&dates=94A3B8&sideNums=E2E8F0&currStreakNum=F8FAFC" width="90%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&hide_border=true&background=0B1220&ring=14B8A6&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=BAE6FD&dates=94A3B8&sideNums=E2E8F0&currStreakNum=F8FAFC" width="90%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0B1220&color=CBD5E1&line=0F766E&point=67E8F9&area=true&area_color=12304A&hide_border=true" width="96%" alt="GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0B1220&color=CBD5E1&line=14B8A6&point=67E8F9&area=true&area_color=0B3B45&hide_border=true" width="96%" alt="GitHub activity graph" />
 </p>
 
 ## Say hello
@@ -106,5 +106,5 @@ My completed 100 Days of Code challenge, focused on building consistency and imp
 <p align="center"><sub>Learning through code · Building with logic · Improving with practice</sub></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,55:12304A,100:0B1220&height=100&section=footer" width="100%" alt="Navy and teal footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:0F766E,100:071923&height=110&section=footer&animation=twinkling" width="100%" alt="Animated teal and cyan footer" />
 </p>
