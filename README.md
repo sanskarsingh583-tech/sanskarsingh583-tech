@@ -21,15 +21,38 @@
 
 I’m an aspiring software developer focused on understanding how programs work from the fundamentals up. I enjoy solving problems with C, experimenting with code, debugging errors, and turning concepts into small working applications.
 
-## ◈ Currently learning
+## 🎓 What I've learned & practised
 
-- Strengthening C programming fundamentals.
-- Practising arrays, strings, structures, pointers, functions, and control flow.
-- Understanding file handling and organising programs into clear functions.
-- Improving problem-solving, debugging, and code readability.
-- Using Git and GitHub to manage and share projects.
+These are concepts I've studied and applied in coding exercises and projects. I'm continuing to strengthen them through practice.
 
-## ⚡ Tools I'm practicing
+### C programming fundamentals
+- Variables, data types, operators, and input/output.
+- Conditional statements and loops.
+- Functions and breaking problems into smaller steps.
+- Arrays and strings.
+- Structures and pointers.
+
+### Working with data
+- File handling: reading from and writing to files.
+- Linked lists and priority-queue concepts.
+- Two-dimensional arrays and grid-based data.
+- Basic text processing and term-frequency analysis.
+
+### Development tools
+- Using Git for version control.
+- Managing repositories and sharing code with GitHub.
+- Writing and running C programs in Visual Studio Code.
+
+## 🚀 What I'm learning now
+
+- Writing clearer, modular C programs with well-organised functions.
+- Strengthening my understanding of pointers and dynamic data structures.
+- Improving problem-solving by breaking larger tasks into smaller logical steps.
+- Practising testing, debugging, and handling different input cases.
+- Building confidence with file-based programs and data processing.
+- Improving my Git/GitHub workflow as I work on projects.
+
+## ⚡ Tools & technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and Visual Studio Code" />
@@ -49,14 +72,14 @@ I’m an aspiring software developer focused on understanding how programs work 
 
 A team-built, menu-driven C application created for a C Programming Mini Hackathon.
 
-**My project experience includes working with:**
+**Project features I worked with:**
 - Vehicle entry and exit, registration-number search, and parking-slot status.
 - A 10-slot parking model with duplicate-entry and full-parking checks.
 - Different Car and Bike rates, with parking duration calculated from HH:MM input.
 - A simulated FASTag/Cash payment choice.
 - Saving completed parking transactions to a text file and displaying parking history.
 
-**Concepts used:** Structures, arrays, strings, functions, loops, conditions, and file handling.
+**Concepts applied:** Structures, arrays, strings, functions, loops, conditions, and file handling.
 
 [Open the Smart Campus Parking repository](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
 
@@ -74,20 +97,6 @@ A completed coding-practice challenge focused on building consistency and streng
 [Open the 100 Days of Code repository](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
 
 </details>
-
-## ✨ What I've done
-
-- Completed the 100 Days of Code challenge focused on C programming.
-- Collaborated with Team Rocket on a Smart Campus Parking System.
-- Practised core C concepts through regular coding exercises.
-- Used GitHub to organise and document my programming work.
-
-## 🛠️ What I'm doing now
-
-- Continuing to improve my C fundamentals and problem-solving.
-- Practising data organisation with arrays and structures.
-- Building confidence with pointers, strings, and file operations.
-- Learning to write code that is easier to read, test, and maintain.
 
 ## 📊 GitHub progress
 
