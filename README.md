@@ -1,102 +1,126 @@
-<!-- Professional profile README | sanskarsingh583-tech -->
+<!-- Profile README | Modern teal + cyan portfolio -->
+
+<h1 align="center">Hi, I'm Sanskar Singh 👋</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071923,35:0B3B45,70:0F766E,100:164E63&height=220&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20BUILDING%20WITH%20LOGIC&descSize=15&descColor=A5F3FC&descAlignY=61&animation=twinkling" width="100%" alt="Animated teal and cyan technology profile banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=5EEAD4&center=true&vCenter=true&width=760&lines=C+Programming+%7C+Learning+by+Building;Developing+logic+through+real+projects;Exploring+data+structures+and+file+handling;Growing+one+program+at+a+time" alt="Animated introduction" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=5EEAD4&center=true&vCenter=true&width=800&lines=Building+projects+with+C;Smart+Campus+Parking+System;Practising+linked+lists+%26+priority+queues;Exploring+text+analysis+%26+grid+simulation;Learning+by+building+and+testing" alt="Animated introduction" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:071923,50:0F766E,100:164E63&height=3&section=header" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-0891B2?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code completed" /></a>
+  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-0891B2?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code" /></a>
 </p>
 
-## Learning log
+---
 
-**Sanskar Singh** · C Programming · Problem Solving · Aspiring Software Developer
+## 🧠 About Me
 
-I learn by writing programs, testing ideas, and applying programming concepts in small and team-based projects.
+I'm an aspiring software developer building a strong foundation in **C programming, problem-solving, and software development**.
 
-## Skills I've learned and practised
+I learn by writing programs, testing ideas, debugging, and applying concepts in practical projects. I have completed a 100 Days of Code challenge and worked with a team on a Smart Campus Parking System.
 
-- **C fundamentals:** variables, data types, operators, input/output, conditions, and loops.
-- **Program structure:** functions, arrays, strings, and structures.
-- **Pointers and data structures:** pointer basics, linked-list concepts, and priority-queue concepts.
-- **Working with data:** file handling, text processing, and term-frequency analysis.
-- **Problem-solving:** breaking tasks into steps, checking edge cases, and debugging programs.
-- **Tools:** Git, GitHub, and Visual Studio Code.
+- 💻 Practising C programming and logical problem-solving
+- 🧩 Exploring data structures, pointers, and file handling
+- 🛠️ Building small programs and learning through project work
+- 📚 Focused on writing clear, organised, and reliable code
 
-## Currently learning
+---
 
-- Improving pointer confidence and understanding dynamic memory management.
-- Practising data structures and algorithmic problem-solving.
-- Writing modular, readable, and maintainable C programs.
-- Improving testing and debugging habits.
-- Becoming more confident with Git branches, commits, and collaboration.
+## 🌟 Featured Project: Smart Campus Parking System
 
-## Tools I'm practicing
+**A team-built C programming project** developed for a C Programming Mini Hackathon.
+
+The project models a campus parking workflow, from vehicle entry to exit and fee calculation.
+
+**What it includes**
+- Vehicle entry and exit management
+- Parking-slot tracking with a 10-slot model
+- Registration-number search and duplicate-entry checks
+- Separate car and bike rate calculations
+- Simulated FASTag/Cash payment selection
+- File-based parking history
+
+**Concepts applied:** C structures, arrays, strings, functions, loops, conditional logic, and file handling.
+
+<p>
+  <a href="https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking"><img src="https://img.shields.io/badge/View- Smart%20Campus%20Parking-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Campus Parking repository" /></a>
+</p>
+
+---
+
+## 🧪 Other Project & Practice Work
+
+### 100 Days of Code — C
+A day-organised C programming practice repository created to build consistency and strengthen programming fundamentals. The repository contains practice folders from Day 01 through Day 96.
+
+[View 100 Days of Code](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+
+### C Project Lab
+
+| Project / Practice Area | Concepts explored |
+|---|---|
+| Campus Help-Desk Queue Simulator | Priority scheduling, linked lists, pointers |
+| Text Signal Analyzer | File processing, strings, term frequency |
+| Cellular Automata Lab | 2D arrays, grid-state simulation |
+
+---
+
+## 🛠️ Tech Stack
+
+**Language**
+<p>
+  <img src="https://img.shields.io/badge/C-0F766E?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+</p>
+
+**Development Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-0E7490?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-155E75?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-0891B2?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+</p>
+
+---
+
+## 📚 Skills & Learning Journey
+
+### Learned and practised
+- C fundamentals: variables, data types, operators, input/output
+- Control flow: conditions and loops
+- Program structure: functions, arrays, strings, and structures
+- Pointer basics and linked-list concepts
+- Priority-queue concepts
+- File handling and text processing
+- Debugging and step-by-step problem-solving
+
+### Currently learning
+- Stronger understanding of pointers and dynamic memory management
+- Data structures and algorithms
+- Modular programming and code organisation
+- More systematic testing and debugging
+- Git collaboration and version-control workflows
+
+---
+
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and Visual Studio Code" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&hide_border=true&bg_color=071923&title_color=67E8F9&icon_color=2DD4BF&text_color=CBD5E1&ring_color=14B8A6" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&hide_border=true&bg_color=071923&title_color=67E8F9&text_color=CBD5E1" height="165" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C-0F766E?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Version%20Control-Git-0E7490?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Platform-GitHub-155E75?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Editor-VS%20Code-0891B2?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-</p>
-
-## Projects I've worked on
-
-<details>
-<summary><b>Batch43_TeamRocket_SmartCampusParking</b> · C · Team project</summary>
-
-A team-built Smart Campus Parking System created for a C Programming Mini Hackathon.
-
-- Vehicle entry and exit, registration-number search, and parking-slot tracking.
-- 10-slot parking model with duplicate-entry and full-parking checks.
-- Separate car and bike rates with parking-duration calculation.
-- Simulated FASTag/Cash payment selection.
-- File-based parking history.
-
-**Concepts used:** Structures, arrays, strings, functions, loops, conditions, and file handling.
-
-[View repository](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
-</details>
-
-<details>
-<summary><b>100-Days-of-Code</b> · C · Completed challenge</summary>
-
-My completed 100 Days of Code challenge, focused on building consistency and improving my C programming skills.
-
-- Day-wise folders for coding practice.
-- Repository contains practice folders from Day 01 through Day 96.
-- Regular exercises involving writing, testing, and debugging C programs.
-
-[View repository](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
-</details>
-
-## Progress so far
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=2DD4BF&text_color=CBD5E1&ring_color=14B8A6" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" height="165" alt="Most used languages" />
-</p>
-
-## Learning streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&hide_border=true&background=0B1220&ring=14B8A6&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=BAE6FD&dates=94A3B8&sideNums=E2E8F0&currStreakNum=F8FAFC" width="90%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanskarsingh583-tech&hide_border=true&background=071923&ring=14B8A6&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=BAE6FD&dates=94A3B8&sideNums=E2E8F0&currStreakNum=F8FAFC" width="90%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=0B1220&color=CBD5E1&line=14B8A6&point=67E8F9&area=true&area_color=0B3B45&hide_border=true" width="96%" alt="GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=071923&color=CBD5E1&line=14B8A6&point=67E8F9&area=true&area_color=0B3B45&hide_border=true" width="96%" alt="GitHub activity graph" />
 </p>
 
-## Contribution Snake
+### Contribution Snake
 
 <p align="center">
   <picture>
@@ -106,15 +130,17 @@ My completed 100 Days of Code challenge, focused on building consistency and imp
   </picture>
 </p>
 
-## Say hello
+---
+
+## 🤝 Connect & Explore
 
 <p align="center">
-  <a href="https://github.com/sanskarsingh583-tech"><img src="https://img.shields.io/badge/GitHub-View%20profile-12304A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20projects-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://github.com/sanskarsingh583-tech"><img src="https://img.shields.io/badge/GitHub-Profile-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 <p align="center"><sub>Learning through code · Building with logic · Improving with practice</sub></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:0F766E,100:071923&height=110&section=footer&animation=twinkling" width="100%" alt="Animated teal and cyan footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,45:0F766E,100:071923&height=110&section=footer" width="100%" alt="Teal and cyan footer" />
 </p>
