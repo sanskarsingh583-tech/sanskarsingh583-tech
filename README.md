@@ -1,30 +1,42 @@
-<!-- Professional GitHub Profile README | sanskarsingh583-tech -->
+<!-- GitHub Profile README | sanskarsingh583-tech -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:164E63,100:0F766E&height=210&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20Programming%20%7C%20Building%20with%20Logic&descSize=17&descColor=CFFAFE&descAlignY=62&animation=fadeIn" width="100%" alt="Navy and teal profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:164E63,100:0F766E&height=220&section=header&text=Sanskar%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=C%20Developer%20%7C%20Learning%20by%20Building&descSize=17&descColor=CFFAFE&descAlignY=62&animation=fadeIn" width="100%" alt="Navy and teal profile banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+in+C;Linked+Lists+%7C+Priority+Queues;Streaming+Text+Analysis;Cellular+Automata+%7C+Grid+Simulation;Smart+Campus+Parking+System;Learning+by+Building+%26+Testing" alt="Short developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=I+build+projects+with+C;Practising+problem+solving+one+program+at+a+time;Exploring+arrays%2C+strings+and+structures;Working+with+file+handling+and+Git;Learning+through+real+project+work" alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100_Days_of_Code-Completed-155E75?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code" /></a>
+<a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-155E75?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code completed" /></a>
 
 </div>
 
 ---
 
-## About
+## Hello, I'm Sanskar 👋
 
-Hi, I'm **Sanskar**, an aspiring software developer focused on strengthening my programming fundamentals through consistent practice and hands-on projects.
+I'm a learner and aspiring software developer building my programming foundation through consistent practice and hands-on projects. Most of my current work is in **C**, where I enjoy turning problem statements into working programs and understanding the logic behind each solution.
 
-- Currently practising **C programming** and problem-solving.
-- Completed a **100 Days of Code** learning challenge.
-- Worked on a **Smart Campus Parking System** with a team.
-- Interested in writing clear code and understanding how software works.
+I believe in learning by writing code, testing it, fixing mistakes and improving step by step.
+
+## What I've Done
+
+- Completed a **100 Days of Code** challenge focused on C programming. My repository documents practice folders from Day 01 through Day 96.
+- Collaborated with **Team Rocket (Batch 43)** on a Smart Campus Parking System built in C.
+- Practised core programming concepts through smaller C exercises and focused project work.
+- Used Git and GitHub to organise and share my learning and project repositories.
+
+## What I'm Working On
+
+- Strengthening my C programming fundamentals and problem-solving approach.
+- Practising arrays, strings, functions, structures and pointers.
+- Improving my understanding of file handling and program organisation.
+- Building small projects that help me apply concepts instead of only studying theory.
+- Becoming more comfortable with Git, GitHub and the software development workflow.
 
 ## Skills & Tools
 
@@ -34,42 +46,62 @@ Hi, I'm **Sanskar**, an aspiring software developer focused on strengthening my 
 
 </div>
 
-**Current focus:** C fundamentals · Arrays and strings · Functions · Structures · File handling · Git and GitHub
+**Programming:** C  
+**Tools:** Git · GitHub · Visual Studio Code  
+**Concepts I've practised:** Arrays · Strings · Functions · Structures · Pointers · Loops · Conditional logic · File handling
 
-## Featured Projects
+## Projects I've Built
 
-### Smart Campus Parking System
+### 1. Smart Campus Parking System
 
-A team-built C project for managing campus parking operations.
+**Team project · C · Team Rocket · Batch 43**
 
-- Vehicle entry, exit and parking-slot tracking
-- Car and bike billing based on parking duration
-- File-based parking history
-- Practice with structures, arrays, functions and file handling
+A menu-driven parking management program developed as a C programming mini-hackathon project. I worked with my team on a program that handles common campus parking operations.
 
-[View repository](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
+**What the project includes:**
+- Vehicle entry and exit with registration-number lookup.
+- Tracking of 10 fixed parking slots and detection of duplicate entries.
+- Separate parking rates for cars and bikes.
+- Parking-duration and charge calculation using HH:MM time.
+- A simulated FASTag/Cash payment selection.
+- Saving completed parking transactions to a text file and viewing parking history.
 
-### 100 Days of Code
+**C concepts used:** Structures, arrays, strings, functions, loops, conditions and file handling.
 
-A day-organised collection of C programming practice from a completed coding challenge.
+[View Smart Campus Parking repository](https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking)
 
-- Practice exercises covering C fundamentals
-- Problem-solving through regular coding
-- Repository documents practice folders through Day 96
+### 2. 100 Days of Code — C Programming
 
-[Explore the repository](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+A day-wise record of my C programming practice. I completed the challenge and used it to build consistency, practise coding regularly and strengthen my problem-solving fundamentals.
 
-## C Project Lab
+- Organised practice in day folders.
+- Worked through C programming exercises.
+- Used regular coding to improve logical thinking and debugging habits.
+- The repository currently contains folders from Day 01 to Day 96.
 
-A collection of focused C projects exploring different programming concepts.
+[View my 100 Days of Code repository](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
 
-| Project | Concepts |
+## C Practice & Concept Projects
+
+Alongside my larger project work, I use focused exercises to explore individual programming concepts:
+
+| Project | What it explores |
 |:--|:--|
 | [Campus Help-Desk Queue Simulator](./projects/c-campus-queue/) | Priority scheduling, linked lists and pointers |
-| [Text Signal Analyzer](./projects/c-text-signal-analyzer/) | File processing, strings and term frequency |
+| [Text Signal Analyzer](./projects/c-text-signal-analyzer/) | Text/file processing, strings and term frequency |
 | [Cellular Automata Lab](./projects/c-cellular-automata/) | 2D arrays and grid-state simulation |
 
 [Browse the project catalogue](./projects/) · [Open the project showcase](./PROJECTS_SHOWCASE.md)
+
+## My Learning Approach
+
+I try to keep my learning practical:
+
+1. Understand the programming concept.
+2. Write a small program to apply it.
+3. Test different inputs and check the output.
+4. Debug issues and improve the solution.
+5. Keep the code organised so I can revisit it later.
 
 ## GitHub Activity
 
@@ -92,20 +124,23 @@ A collection of focused C projects exploring different programming concepts.
 
 </div>
 
-## Learning Goals
+## Goals Ahead
 
-- Improve C programming and problem-solving skills.
-- Build and refine practical projects.
-- Write readable, maintainable code.
-- Learn more about software development tools and workflows.
+- Keep improving my C programming and problem-solving skills.
+- Build more useful projects and learn from each one.
+- Write code that is readable, structured and easier to maintain.
+- Grow my understanding of software development tools and workflows.
+- Explore new programming concepts as my foundation gets stronger.
 
 ---
 
 <div align="center">
 
-**Thanks for visiting.**
+**Thanks for visiting my profile!**
 
-[GitHub repositories](https://github.com/sanskarsingh583-tech?tab=repositories) · [100 Days of Code](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+I’m learning, experimenting and building one project at a time.
+
+[Explore all repositories](https://github.com/sanskarsingh583-tech?tab=repositories) · [Connect on GitHub](https://github.com/sanskarsingh583-tech)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:164E63,100:0F172A&height=70&section=footer" width="100%" alt="" />
 
