@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Learning+and+building+with+C;Practising+problem+solving;Growing+through+hands-on+projects;Improving+one+program+at+a+time" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=67E8F9&center=true&vCenter=true&width=760&lines=Building+projects+with+C;Smart+Campus+Parking+System;Practising+linked+lists+%26+priority+queues;Exploring+text+analysis+%26+grid+simulation;Learning+by+building+and+testing" alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -17,17 +17,24 @@
 
 **Sanskar Singh** · C Programming · Problem Solving · Aspiring Software Developer
 
+I learn by writing programs, testing ideas, and applying programming concepts in small and team-based projects.
+
+## Skills I've learned and practised
+
+- **C fundamentals:** variables, data types, operators, input/output, conditions, and loops.
+- **Program structure:** functions, arrays, strings, and structures.
+- **Pointers and data structures:** pointer basics, linked-list concepts, and priority-queue concepts.
+- **Working with data:** file handling, text processing, and term-frequency analysis.
+- **Problem-solving:** breaking tasks into steps, checking edge cases, and debugging programs.
+- **Tools:** Git, GitHub, and Visual Studio Code.
+
 ## Currently learning
 
-> Building my programming foundation through C, data structures, hands-on projects, and consistent practice.
-
-**Learning next**
-
-- Strengthening C programming fundamentals.
-- Data structures and problem-solving.
-- Pointers, structures, and linked lists.
-- File handling and working with data.
-- Writing modular, readable, and well-tested programs.
+- Improving pointer confidence and understanding dynamic memory management.
+- Practising data structures and algorithmic problem-solving.
+- Writing modular, readable, and maintainable C programs.
+- Improving testing and debugging habits.
+- Becoming more confident with Git branches, commits, and collaboration.
 
 ## Tools I'm practicing
 
@@ -42,10 +49,10 @@
   <img src="https://img.shields.io/badge/Editor-VS%20Code-0369A1?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
-## Projects in progress
+## Projects I've worked on
 
 <details>
-<summary><b>Batch43_TeamRocket_SmartCampusParking</b> · C</summary>
+<summary><b>Batch43_TeamRocket_SmartCampusParking</b> · C · Team project</summary>
 
 A team-built Smart Campus Parking System created for a C Programming Mini Hackathon.
 
@@ -61,7 +68,7 @@ A team-built Smart Campus Parking System created for a C Programming Mini Hackat
 </details>
 
 <details>
-<summary><b>100-Days-of-Code</b> · C</summary>
+<summary><b>100-Days-of-Code</b> · C · Completed challenge</summary>
 
 My completed 100 Days of Code challenge, focused on building consistency and improving my C programming skills.
 
