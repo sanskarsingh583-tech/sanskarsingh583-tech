@@ -1,20 +1,27 @@
 <!-- Profile README for sanskarsingh583-tech -->
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=sanskarsingh583-tech&theme=zen" alt="Sanskar Singh profile hero" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:312E81,70:7C3AED,100:DB2777&height=235&section=header&text=Sanskar%20Singh&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=C%20PROGRAMMING%20%7C%20PROBLEM%20SOLVING%20%7C%20BUILDING&descSize=15&descColor=FCE7F3&descAlignY=61&animation=fadeIn" width="100%" alt="Purple and pink gradient profile banner" />
 </p>
 
 <p align="center">
-  **Sanskar Singh** · C Programming · Problem Solving · Project-Based Learning
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=850&color=C4B5FD&center=true&vCenter=true&width=650&lines=Learning+to+build+with+C;Turning+problems+into+working+programs;Practising+and+improving+every+day;Building+projects+with+logic+and+curiosity" alt="Animated programming introduction" />
 </p>
 
-## Learning log
+<p align="center">
+  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100_DAYS_OF_CODE-COMPLETED-DB2777?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code completed" /></a>
+</p>
+
+---
+
+## ✦ Learning log
 
 > Building a strong programming foundation through consistent C practice, team projects, and learning by doing.
 
 I’m an aspiring software developer focused on understanding how programs work from the fundamentals up. I enjoy solving problems with C, experimenting with code, debugging errors, and turning concepts into small working applications.
 
-## Currently learning
+## ◈ Currently learning
 
 - Strengthening C programming fundamentals.
 - Practising arrays, strings, structures, pointers, functions, and control flow.
@@ -22,16 +29,20 @@ I’m an aspiring software developer focused on understanding how programs work 
 - Improving problem-solving, debugging, and code readability.
 - Using Git and GitHub to manage and share projects.
 
-## Tools I'm practicing
+## ⚡ Tools I'm practicing
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sanskarsingh583-tech&theme=zen" alt="Sanskar's technology stack" />
+  <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and Visual Studio Code" />
 </p>
 
-**Primary language:** C  
-**Tools:** Git · GitHub · Visual Studio Code
+<p align="center">
+  <img src="https://img.shields.io/badge/PRIMARY_LANGUAGE-C-7C3AED?style=flat-square&logo=c&logoColor=white" alt="C programming" />
+  <img src="https://img.shields.io/badge/VERSION_CONTROL-Git-DB2777?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/PLATFORM-GitHub-4F46E5?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/EDITOR-VS%20Code-0891B2?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+</p>
 
-## Projects I've worked on
+## 🚀 Projects I've worked on
 
 <details>
 <summary><b>Smart Campus Parking System</b> · C · Team Rocket (Batch 43)</summary>
@@ -64,31 +75,40 @@ A completed coding-practice challenge focused on building consistency and streng
 
 </details>
 
-## What I've done
+## ✨ What I've done
 
 - Completed the 100 Days of Code challenge focused on C programming.
 - Collaborated with Team Rocket on a Smart Campus Parking System.
 - Practised core C concepts through regular coding exercises.
 - Used GitHub to organise and document my programming work.
 
-## What I'm doing now
+## 🛠️ What I'm doing now
 
 - Continuing to improve my C fundamentals and problem-solving.
 - Practising data organisation with arrays and structures.
 - Building confidence with pointers, strings, and file operations.
 - Learning to write code that is easier to read, test, and maintain.
 
-## Progress so far
+## 📊 GitHub progress
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sanskarsingh583-tech&theme=zen" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sanskarsingh583-tech&show_icons=true&hide_border=true&bg_color=111827&title_color=F472B6&icon_color=A78BFA&text_color=E5E7EB&ring_color=7C3AED" height="170" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarsingh583-tech&layout=compact&hide_border=true&bg_color=111827&title_color=F472B6&text_color=E5E7EB" height="170" alt="Most used programming languages" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sanskarsingh583-tech&theme=zen" alt="GitHub contribution activity heatmap" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanskarsingh583-tech&bg_color=111827&color=E5E7EB&line=A78BFA&point=F472B6&area=true&area_color=312E81&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
 </p>
 
-## How I approach learning
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" width="88%" alt="Animated GitHub contribution snake" />
+  </picture>
+</p>
+
+## 🧭 How I approach learning
 
 1. Understand the concept and the problem.
 2. Break the task into smaller steps.
@@ -96,18 +116,15 @@ A completed coding-practice challenge focused on building consistency and streng
 4. Test different inputs and debug issues.
 5. Review the code and improve its structure.
 
-## Say hello
+## 🤝 Say hello
 
 <p align="center">
-  <a href="https://github.com/sanskarsingh583-tech">
-    <img src="https://www.gitskins.com/api/section/social?username=sanskarsingh583-tech&theme=zen" alt="GitHub profile links" />
-  </a>
+  <a href="https://github.com/sanskarsingh583-tech"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore%20my%20code-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
 </p>
+
+<p align="center"><sub><b>Learn with curiosity · Build with logic · Improve with every iteration</b></sub></p>
 
 <p align="center">
-  <a href="https://github.com/sanskarsingh583-tech?tab=repositories">Explore my repositories</a>
-  ·
-  <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code">My C practice journey</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,50:7C3AED,100:111827&height=115&section=footer" width="100%" alt="Purple and pink gradient footer" />
 </p>
-
-<p align="center"><sub>Learning through code · Improving one project at a time</sub></p>
