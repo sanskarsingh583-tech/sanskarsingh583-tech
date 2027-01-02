@@ -116,11 +116,6 @@ I'm building my programming foundation through C, logical problem-solving, and h
 
 ## 📈 Contribution Activity
 
-<!-- Animated 3D contribution calendar -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/profile-3d/profile-green-animate.svg" alt="Animated 3D GitHub contribution calendar" width="100%" />
-</p>
-
 <!-- Animated contribution snake -->
 <p align="center">
   <picture>
