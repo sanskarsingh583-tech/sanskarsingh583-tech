@@ -154,6 +154,20 @@ Each project has its own source code and README. The first versions were prepare
 
 </div>
 
+### 🐍 Animated contribution snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/sanskarsingh583-tech/sanskarsingh583-tech/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+<sub>Generated automatically from the public contribution graph. The animation appears after the workflow completes and publishes its first SVG.</sub>
+
+</div>
+
 ### 🔎 Verified contribution examples
 
 The links below open original GitHub commits. They show concrete changes rather than manually generated activity numbers.
