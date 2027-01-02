@@ -24,8 +24,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit generated contribution visuals
-        uses: stefanzweifel/git-auto-commit-action@v5
+      - name: Publish 3D calendar to its own branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          commit_message: "chore: refresh 3D contribution visuals"
-          file_pattern: profile-3d-contrib/*.svg
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: profile-3d
+          publish_dir: ./profile-3d-contrib
+          force_orphan: true
