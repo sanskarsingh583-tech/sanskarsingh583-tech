@@ -1,0 +1,29 @@
+name: Generate 3D contribution calendar
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: sanskarsingh583-tech
+        with:
+          USERNAME: sanskarsingh583-tech
+          OUTPUT_DIR: profile-3d-contrib
+          THEME: night-rainbow
+
+      - name: Commit generated calendar
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update 3D contribution calendar"
+          file_pattern: profile-3d-contrib/*.svg
