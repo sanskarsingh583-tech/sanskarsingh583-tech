@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/sanskarsingh583-tech?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
   <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code"><img src="https://img.shields.io/badge/100%20Days%20of%20Code-Completed-0891B2?style=for-the-badge&logo=codeforces&logoColor=white" alt="100 Days of Code" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sanskarsingh583-tech&color=0F766E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
@@ -52,16 +53,28 @@ The project models a campus parking workflow, from vehicle entry to exit and fee
 
 ---
 
-## 🧪 Other Project & Practice Work
+## 🧪 Project Showcase
 
-### 100 Days of Code — C
-A day-organised C programming practice repository created to build consistency and strengthen programming fundamentals. The repository contains practice folders from Day 01 through Day 96.
-
-[View 100 Days of Code](https://github.com/sanskarsingh583-tech/100-Days-of-Code)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 Smart Campus Parking System</h3>
+      <p>Team-built C project for managing campus vehicle entry, parking slots, and billing.</p>
+      <p><b>Focus:</b> Structures · Arrays · File handling</p>
+      <a href="https://github.com/sanskarsingh583-tech/Batch43_TeamRocket_SmartCampusParking">View project ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 100 Days of Code</h3>
+      <p>Day-organised C programming practice. The repository contains folders from Day 01 through Day 96.</p>
+      <p><b>Focus:</b> Consistency · C fundamentals · Practice</p>
+      <a href="https://github.com/sanskarsingh583-tech/100-Days-of-Code">View repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 ### C Project Lab
 
-| Project / Practice Area | Concepts explored |
+| Project / Practice Area | What I explored |
 |---|---|
 | Campus Help-Desk Queue Simulator | Priority scheduling, linked lists, pointers |
 | Text Signal Analyzer | File processing, strings, term frequency |
